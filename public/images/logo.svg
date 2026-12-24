@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 295 56" fill="none" role="img" aria-label="Harshit Lifts">
+  <defs>
+    <linearGradient id="hlEmber" x1="0" y1="0" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF7A2E"/>
+      <stop offset="55%" stop-color="#FF4500"/>
+      <stop offset="100%" stop-color="#B82D00"/>
+    </linearGradient>
+    <linearGradient id="hlSteel" x1="0" y1="0" x2="0" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#B4BCCB"/>
+    </linearGradient>
+  </defs>
+  <!-- Hexagonal Weight Plate Emblem -->
+  <path d="M28 3L49.5 15.5V40.5L28 53L6.5 40.5V15.5L28 3Z" fill="#0D0F14" stroke="url(#hlEmber)" stroke-width="2.5"/>
+  <path d="M28 8L45 18V38L28 48L11 38V18L28 8Z" fill="none" stroke="#272C3A" stroke-width="1"/>
+  <!-- Stylized HL Barbell Monogram -->
+  <rect x="13" y="26" width="30" height="4" rx="1" fill="url(#hlEmber)"/>
+  <rect x="16" y="16" width="5" height="24" rx="1.5" fill="url(#hlSteel)"/>
+  <rect x="35" y="16" width="5" height="24" rx="1.5" fill="url(#hlSteel)"/>
+  <rect x="25.5" y="19" width="5" height="18" rx="1" fill="url(#hlEmber)"/>
+  <!-- Wordmark (single text element with tspan so words NEVER overlap in any font) -->
+  <text x="64" y="30" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-weight="900" font-size="24" letter-spacing="1.5">
+    <tspan fill="#F5F6F8">HARSHIT</tspan><tspan fill="#FF4500" dx="12">LIFTS</tspan>
+  </text>
+  <text x="65" y="45" font-family="Consolas, 'Courier New', monospace" font-weight="600" font-size="9" letter-spacing="2.8" fill="#9CA3AF">FORGED PERFORMANCE</text>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "name": "Harshit Lifts — Lab-Tested Sports Nutrition",
+  "short_name": "Harshit Lifts",
+  "description": "Premium lab-tested whey protein, creatine monohydrate, pre-workout, and bodybuilding supplements engineered for serious lifters.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07080A",
+  "theme_color": "#FF4500",
+  "icons": [
+    {
+      "src": "/images/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

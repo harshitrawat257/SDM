@@ -1,0 +1,9 @@
+node_modules/
+.env
+data/*.db
+data/*.db-journal
+data/*.db.tmp
+public/css/style.css.map
+*.log
+.DS_Store
+Thumbs.db
