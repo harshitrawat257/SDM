@@ -180,8 +180,8 @@ function renderSeoHead({
   <meta name="bingbot" content="${escapeHtml(robots)}">
   <meta name="theme-color" content="#FF4500">
   <meta name="format-detection" content="telephone=no">
-  <!-- Search Console & Bing Webmaster Verification Placeholders -->
-  <!-- <meta name="google-site-verification" content="YOUR_GOOGLE_VERIFICATION_CODE"> -->
+  <!-- Search Console & Bing Webmaster Verification -->
+  <meta name="google-site-verification" content="bueInk1fb6Ukjihu7nlY-M6QInGeA1NsHF5sef31W-Y" />
   <!-- <meta name="msvalidate.01" content="YOUR_BING_VERIFICATION_CODE"> -->
   <link rel="canonical" href="${escapeHtml(fullCanonical)}">
   <link rel="alternate" hreflang="en-IN" href="${escapeHtml(fullCanonical)}">
